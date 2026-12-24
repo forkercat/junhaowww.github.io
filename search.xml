@@ -627,6 +627,8 @@
       
         <tags>
             
+            <tag> 全局变量 </tag>
+            
             <tag> auto </tag>
             
             <tag> static </tag>
@@ -634,8 +636,6 @@
             <tag> register </tag>
             
             <tag> extern </tag>
-            
-            <tag> 全局变量 </tag>
             
             <tag> 静态变量 </tag>
             
